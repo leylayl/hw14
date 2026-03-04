@@ -1,0 +1,52 @@
+body {
+    background-color: #f3e5f5; /* Very light purple background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; /* Limits the width of the center block */
+    text-align: center;
+}
+
+h1 {
+    color: #6a1b9a; /* Deep purple for titles */
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #d1c4e9;
+    border-radius: 5px;
+    box-sizing: border-box; /* Prevents input from overflowing */
+}
+
+button {
+    background-color: #9c27b0; /* Vibrant purple button */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #7b1fa2;
+}
+
+a {
+    color: #7b1fa2;
+    text-decoration: none;
+}

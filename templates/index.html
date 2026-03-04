@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>My Tasks</h1>
+        <p>Logged in as: <strong>{{ session['user'] }}</strong></p>
+        
+        <form action="{{ url_for('add_task') }}" method="POST" style="margin-bottom: 20px;">
+            <input type="text" name="task" placeholder="What needs to be done?" required>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <ul style="list-style: none; padding: 0; text-align: left;">
+            {% for task in tasks %}
+                <li style="background: #f9f4ff; border-bottom: 1px solid #d1c4e9; padding: 10px; margin-bottom: 5px; border-radius: 4px;">
+                    {{ task }}
+                </li>
+            {% endfor %}
+        </ul>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        <a href="{{ url_for('logout') }}" style="color: #9c27b0;">Logout</a>
+    </div>
+</body>
+</html>
